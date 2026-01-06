@@ -1,0 +1,8 @@
+/* Custom Branding and Typography */
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+.whatsapp-green { background-color: #25D366; }
+.whatsapp-green-light { background-color: #128C7E; }
+.whatsapp-dark { background-color: #075E54; }
