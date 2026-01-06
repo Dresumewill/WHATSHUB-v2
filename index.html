@@ -252,6 +252,25 @@
                     </div>
                 </div>
             </section>
+
+            <!-- Templates Section -->
+            <section id="templates" class="section-content hidden">
+                <div class="bg-white rounded-lg shadow">
+                    <div class="p-6 border-b border-gray-200">
+                        <div class="flex justify-between items-center">
+                            <h2 class="text-xl font-semibold text-gray-900">Message Templates</h2>
+                            <button onclick="openTemplateModal()" class="whatsapp-green text-white px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">
+                                <i class="fas fa-plus mr-2"></i>Create Template
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div id="templatesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <!-- Templates will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
         </main>
     </div>   
     
