@@ -30,15 +30,15 @@
         </div>
         
         <nav class="p-4 space-y-2" id="mainNav">
-            <a href="#" onclick="showSection('dashboard')" class="nav-item sidebar-item flex items-center space-x-3 p-3 rounded-lg bg-blue-50 text-blue-700">
+            <a href="#" onclick="showSection('dashboard')" class="sidebar-item flex items-center space-x-3 p-3 rounded-lg bg-blue-50 text-blue-700">
                 <i class="fas fa-tachometer-alt"></i>
                 <span class="font-medium">Dashboard</span>
             </a>
-            <a href="#" onclick="showSection('contacts')" class="nav-item sidebar-item flex items-center space-x-3 p-3 rounded-lg hover:bg-gray-100 text-gray-700">
+            <a href="#" onclick="showSection('contacts')" class="sidebar-item flex items-center space-x-3 p-3 rounded-lg hover:bg-gray-100 text-gray-700">
                 <i class="fas fa-users"></i>
                 <span>Contacts</span>
             </a>
-            <a href="#" onclick="showSection('templates')" class="nav-item sidebar-item flex items-center space-x-3 p-3 rounded-lg hover:bg-gray-100 text-gray-700">
+            <a href="#" onclick="showSection('templates')" class="sidebar-item flex items-center space-x-3 p-3 rounded-lg hover:bg-gray-100 text-gray-700">
                 <i class="fas fa-file-alt"></i>
                 <span>Templates</span>
             </a>
@@ -72,14 +72,27 @@
         </div>
     </div>
 
+    <!-- Main Content -->
     <div class="lg:ml-64 min-h-screen">
         <header class="bg-white shadow-sm border-b border-gray-200">
-            <div class="px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
                 <div class="flex items-center">
-                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100">
+                    <button onclick="toggleMobileMenu()" 
+                        class="lg:hidden p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100">
                         <i class="fas fa-bars"></i>
                     </button>
                     <h1 id="pageTitle" class="ml-2 text-2xl font-bold text-gray-900">Dashboard</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                        <button class="p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100">
+                            <i class="fas fa-bell"></i>
+                        </button>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 whatsapp-green rounded-full"></div>
+                            <span class="text-sm text-gray-600">Connected</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </header>
