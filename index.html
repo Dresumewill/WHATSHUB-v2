@@ -12,7 +12,38 @@
 
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+
+<body class="bg-gray-50">
+    <div id="mobileMenuOverlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden lg:hidden" onclick="closeMobileMenu()"></div>
+
+    <div id="sidebar" class="fixed left-0 top-0 h-full w-64 bg-white shadow-lg transform transition-transform duration-300 z-50 -translate-x-full lg:translate-x-0">
+        <div class="p-6 border-b border-gray-200">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 whatsapp-green rounded-lg flex items-center justify-center">
+                    <i class="fab fa-whatsapp text-white text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-gray-800">WhatsHub</h1>
+                    <p class="text-sm text-gray-500">Business Automation</p>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="p-4 space-y-2" id="mainNav">
+            <a href="#" onclick="showSection('dashboard')" class="nav-item sidebar-item flex items-center space-x-3 p-3 rounded-lg bg-blue-50 text-blue-700">
+                <i class="fas fa-tachometer-alt"></i>
+                <span class="font-medium">Dashboard</span>
+            </a>
+            <a href="#" onclick="showSection('contacts')" class="nav-item sidebar-item flex items-center space-x-3 p-3 rounded-lg hover:bg-gray-100 text-gray-700">
+                <i class="fas fa-users"></i>
+                <span>Contacts</span>
+            </a>
+            <a href="#" onclick="showSection('templates')" class="nav-item sidebar-item flex items-center space-x-3 p-3 rounded-lg hover:bg-gray-100 text-gray-700">
+                <i class="fas fa-file-alt"></i>
+                <span>Templates</span>
+            </a>
+        </nav>
+    </div>
     
 </body>
 </html>
